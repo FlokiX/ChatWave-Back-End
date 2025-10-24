@@ -1,0 +1,854 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8B7528FD-CC0A-4BC1-A39D-F97A8BC090BD}|MyChatApp.Domain\\MyChatApp.Domain.csproj|c:\\users\\zikol\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\mychatapp-master\\mychatapp.domain\\repositories\\ichatmessagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B7528FD-CC0A-4BC1-A39D-F97A8BC090BD}|MyChatApp.Domain\\MyChatApp.Domain.csproj|solutionrelative:mychatapp.domain\\repositories\\ichatmessagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C731C33-4C0B-43EB-BEF4-7B8AA547A815}|MyChatApp.API\\MyChatApp.API.csproj|c:\\users\\zikol\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\mychatapp-master\\mychatapp.api\\mychatapp.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{2C731C33-4C0B-43EB-BEF4-7B8AA547A815}|MyChatApp.API\\MyChatApp.API.csproj|solutionrelative:mychatapp.api\\mychatapp.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C731C33-4C0B-43EB-BEF4-7B8AA547A815}|MyChatApp.API\\MyChatApp.API.csproj|c:\\users\\zikol\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\mychatapp-master\\mychatapp.api\\service\\fileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C731C33-4C0B-43EB-BEF4-7B8AA547A815}|MyChatApp.API\\MyChatApp.API.csproj|solutionrelative:mychatapp.api\\service\\fileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C731C33-4C0B-43EB-BEF4-7B8AA547A815}|MyChatApp.API\\MyChatApp.API.csproj|c:\\users\\zikol\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\mychatapp-master\\mychatapp.api\\dto\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C731C33-4C0B-43EB-BEF4-7B8AA547A815}|MyChatApp.API\\MyChatApp.API.csproj|solutionrelative:mychatapp.api\\dto\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16B12705-8C0C-4EC6-ADA9-439D39630D5C}|MyChatApp.Application\\MyChatApp.Application.csproj|c:\\users\\zikol\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\mychatapp-master\\mychatapp.application\\services\\auth\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16B12705-8C0C-4EC6-ADA9-439D39630D5C}|MyChatApp.Application\\MyChatApp.Application.csproj|solutionrelative:mychatapp.application\\services\\auth\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16B12705-8C0C-4EC6-ADA9-439D39630D5C}|MyChatApp.Application\\MyChatApp.Application.csproj|c:\\users\\zikol\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\mychatapp-master\\mychatapp.application\\services\\auth\\jwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16B12705-8C0C-4EC6-ADA9-439D39630D5C}|MyChatApp.Application\\MyChatApp.Application.csproj|solutionrelative:mychatapp.application\\services\\auth\\jwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B7528FD-CC0A-4BC1-A39D-F97A8BC090BD}|MyChatApp.Domain\\MyChatApp.Domain.csproj|c:\\users\\zikol\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\mychatapp-master\\mychatapp.domain\\repositories\\ichatrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B7528FD-CC0A-4BC1-A39D-F97A8BC090BD}|MyChatApp.Domain\\MyChatApp.Domain.csproj|solutionrelative:mychatapp.domain\\repositories\\ichatrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B7528FD-CC0A-4BC1-A39D-F97A8BC090BD}|MyChatApp.Domain\\MyChatApp.Domain.csproj|c:\\users\\zikol\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\mychatapp-master\\mychatapp.domain\\repositories\\icontactrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B7528FD-CC0A-4BC1-A39D-F97A8BC090BD}|MyChatApp.Domain\\MyChatApp.Domain.csproj|solutionrelative:mychatapp.domain\\repositories\\icontactrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65A42278-B489-471F-877D-7D9876937E18}|MyChatApp.Infrastructure\\MyChatApp.Infrastructure.csproj|c:\\users\\zikol\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\mychatapp-master\\mychatapp.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65A42278-B489-471F-877D-7D9876937E18}|MyChatApp.Infrastructure\\MyChatApp.Infrastructure.csproj|solutionrelative:mychatapp.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B7528FD-CC0A-4BC1-A39D-F97A8BC090BD}|MyChatApp.Domain\\MyChatApp.Domain.csproj|c:\\users\\zikol\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\mychatapp-master\\mychatapp.domain\\valueobjects\\passwordhash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B7528FD-CC0A-4BC1-A39D-F97A8BC090BD}|MyChatApp.Domain\\MyChatApp.Domain.csproj|solutionrelative:mychatapp.domain\\valueobjects\\passwordhash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B7528FD-CC0A-4BC1-A39D-F97A8BC090BD}|MyChatApp.Domain\\MyChatApp.Domain.csproj|c:\\users\\zikol\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\mychatapp-master\\mychatapp.domain\\valueobjects\\email.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B7528FD-CC0A-4BC1-A39D-F97A8BC090BD}|MyChatApp.Domain\\MyChatApp.Domain.csproj|solutionrelative:mychatapp.domain\\valueobjects\\email.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B7528FD-CC0A-4BC1-A39D-F97A8BC090BD}|MyChatApp.Domain\\MyChatApp.Domain.csproj|c:\\users\\zikol\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\mychatapp-master\\mychatapp.domain\\valueobjects\\displayname.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B7528FD-CC0A-4BC1-A39D-F97A8BC090BD}|MyChatApp.Domain\\MyChatApp.Domain.csproj|solutionrelative:mychatapp.domain\\valueobjects\\displayname.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B7528FD-CC0A-4BC1-A39D-F97A8BC090BD}|MyChatApp.Domain\\MyChatApp.Domain.csproj|c:\\users\\zikol\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\mychatapp-master\\mychatapp.domain\\valueobjects\\dateofbirth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B7528FD-CC0A-4BC1-A39D-F97A8BC090BD}|MyChatApp.Domain\\MyChatApp.Domain.csproj|solutionrelative:mychatapp.domain\\valueobjects\\dateofbirth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B7528FD-CC0A-4BC1-A39D-F97A8BC090BD}|MyChatApp.Domain\\MyChatApp.Domain.csproj|c:\\users\\zikol\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\mychatapp-master\\mychatapp.domain\\valueobjects\\valueobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B7528FD-CC0A-4BC1-A39D-F97A8BC090BD}|MyChatApp.Domain\\MyChatApp.Domain.csproj|solutionrelative:mychatapp.domain\\valueobjects\\valueobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B7528FD-CC0A-4BC1-A39D-F97A8BC090BD}|MyChatApp.Domain\\MyChatApp.Domain.csproj|c:\\users\\zikol\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\mychatapp-master\\mychatapp.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B7528FD-CC0A-4BC1-A39D-F97A8BC090BD}|MyChatApp.Domain\\MyChatApp.Domain.csproj|solutionrelative:mychatapp.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65A42278-B489-471F-877D-7D9876937E18}|MyChatApp.Infrastructure\\MyChatApp.Infrastructure.csproj|c:\\users\\zikol\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\mychatapp-master\\mychatapp.infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65A42278-B489-471F-877D-7D9876937E18}|MyChatApp.Infrastructure\\MyChatApp.Infrastructure.csproj|solutionrelative:mychatapp.infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65A42278-B489-471F-877D-7D9876937E18}|MyChatApp.Infrastructure\\MyChatApp.Infrastructure.csproj|c:\\users\\zikol\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\mychatapp-master\\mychatapp.infrastructure\\repositories\\contactrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65A42278-B489-471F-877D-7D9876937E18}|MyChatApp.Infrastructure\\MyChatApp.Infrastructure.csproj|solutionrelative:mychatapp.infrastructure\\repositories\\contactrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65A42278-B489-471F-877D-7D9876937E18}|MyChatApp.Infrastructure\\MyChatApp.Infrastructure.csproj|c:\\users\\zikol\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\mychatapp-master\\mychatapp.infrastructure\\repositories\\chatrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65A42278-B489-471F-877D-7D9876937E18}|MyChatApp.Infrastructure\\MyChatApp.Infrastructure.csproj|solutionrelative:mychatapp.infrastructure\\repositories\\chatrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65A42278-B489-471F-877D-7D9876937E18}|MyChatApp.Infrastructure\\MyChatApp.Infrastructure.csproj|c:\\users\\zikol\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\mychatapp-master\\mychatapp.infrastructure\\repositories\\chatmessagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65A42278-B489-471F-877D-7D9876937E18}|MyChatApp.Infrastructure\\MyChatApp.Infrastructure.csproj|solutionrelative:mychatapp.infrastructure\\repositories\\chatmessagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65A42278-B489-471F-877D-7D9876937E18}|MyChatApp.Infrastructure\\MyChatApp.Infrastructure.csproj|c:\\users\\zikol\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\mychatapp-master\\mychatapp.infrastructure\\data\\appdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65A42278-B489-471F-877D-7D9876937E18}|MyChatApp.Infrastructure\\MyChatApp.Infrastructure.csproj|solutionrelative:mychatapp.infrastructure\\data\\appdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B7528FD-CC0A-4BC1-A39D-F97A8BC090BD}|MyChatApp.Domain\\MyChatApp.Domain.csproj|c:\\users\\zikol\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\mychatapp-master\\mychatapp.domain\\valueobjects\\username.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B7528FD-CC0A-4BC1-A39D-F97A8BC090BD}|MyChatApp.Domain\\MyChatApp.Domain.csproj|solutionrelative:mychatapp.domain\\valueobjects\\username.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B7528FD-CC0A-4BC1-A39D-F97A8BC090BD}|MyChatApp.Domain\\MyChatApp.Domain.csproj|c:\\users\\zikol\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\mychatapp-master\\mychatapp.domain\\repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B7528FD-CC0A-4BC1-A39D-F97A8BC090BD}|MyChatApp.Domain\\MyChatApp.Domain.csproj|solutionrelative:mychatapp.domain\\repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B7528FD-CC0A-4BC1-A39D-F97A8BC090BD}|MyChatApp.Domain\\MyChatApp.Domain.csproj|c:\\users\\zikol\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\mychatapp-master\\mychatapp.domain\\entities\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B7528FD-CC0A-4BC1-A39D-F97A8BC090BD}|MyChatApp.Domain\\MyChatApp.Domain.csproj|solutionrelative:mychatapp.domain\\entities\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B7528FD-CC0A-4BC1-A39D-F97A8BC090BD}|MyChatApp.Domain\\MyChatApp.Domain.csproj|c:\\users\\zikol\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\mychatapp-master\\mychatapp.domain\\entities\\chatmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B7528FD-CC0A-4BC1-A39D-F97A8BC090BD}|MyChatApp.Domain\\MyChatApp.Domain.csproj|solutionrelative:mychatapp.domain\\entities\\chatmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B7528FD-CC0A-4BC1-A39D-F97A8BC090BD}|MyChatApp.Domain\\MyChatApp.Domain.csproj|c:\\users\\zikol\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\mychatapp-master\\mychatapp.domain\\entities\\chat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B7528FD-CC0A-4BC1-A39D-F97A8BC090BD}|MyChatApp.Domain\\MyChatApp.Domain.csproj|solutionrelative:mychatapp.domain\\entities\\chat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16B12705-8C0C-4EC6-ADA9-439D39630D5C}|MyChatApp.Application\\MyChatApp.Application.csproj|c:\\users\\zikol\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\mychatapp-master\\mychatapp.application\\services\\chatlogic\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16B12705-8C0C-4EC6-ADA9-439D39630D5C}|MyChatApp.Application\\MyChatApp.Application.csproj|solutionrelative:mychatapp.application\\services\\chatlogic\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16B12705-8C0C-4EC6-ADA9-439D39630D5C}|MyChatApp.Application\\MyChatApp.Application.csproj|c:\\users\\zikol\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\mychatapp-master\\mychatapp.application\\services\\chatlogic\\contactservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16B12705-8C0C-4EC6-ADA9-439D39630D5C}|MyChatApp.Application\\MyChatApp.Application.csproj|solutionrelative:mychatapp.application\\services\\chatlogic\\contactservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16B12705-8C0C-4EC6-ADA9-439D39630D5C}|MyChatApp.Application\\MyChatApp.Application.csproj|c:\\users\\zikol\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\mychatapp-master\\mychatapp.application\\services\\chatlogic\\chatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16B12705-8C0C-4EC6-ADA9-439D39630D5C}|MyChatApp.Application\\MyChatApp.Application.csproj|solutionrelative:mychatapp.application\\services\\chatlogic\\chatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16B12705-8C0C-4EC6-ADA9-439D39630D5C}|MyChatApp.Application\\MyChatApp.Application.csproj|c:\\users\\zikol\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\mychatapp-master\\mychatapp.application\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16B12705-8C0C-4EC6-ADA9-439D39630D5C}|MyChatApp.Application\\MyChatApp.Application.csproj|solutionrelative:mychatapp.application\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16B12705-8C0C-4EC6-ADA9-439D39630D5C}|MyChatApp.Application\\MyChatApp.Application.csproj|c:\\users\\zikol\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\mychatapp-master\\mychatapp.application\\interfaces\\ifileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16B12705-8C0C-4EC6-ADA9-439D39630D5C}|MyChatApp.Application\\MyChatApp.Application.csproj|solutionrelative:mychatapp.application\\interfaces\\ifileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16B12705-8C0C-4EC6-ADA9-439D39630D5C}|MyChatApp.Application\\MyChatApp.Application.csproj|c:\\users\\zikol\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\mychatapp-master\\mychatapp.application\\interfaces\\icontactservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16B12705-8C0C-4EC6-ADA9-439D39630D5C}|MyChatApp.Application\\MyChatApp.Application.csproj|solutionrelative:mychatapp.application\\interfaces\\icontactservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16B12705-8C0C-4EC6-ADA9-439D39630D5C}|MyChatApp.Application\\MyChatApp.Application.csproj|c:\\users\\zikol\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\mychatapp-master\\mychatapp.application\\interfaces\\ichatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16B12705-8C0C-4EC6-ADA9-439D39630D5C}|MyChatApp.Application\\MyChatApp.Application.csproj|solutionrelative:mychatapp.application\\interfaces\\ichatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16B12705-8C0C-4EC6-ADA9-439D39630D5C}|MyChatApp.Application\\MyChatApp.Application.csproj|c:\\users\\zikol\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\mychatapp-master\\mychatapp.application\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16B12705-8C0C-4EC6-ADA9-439D39630D5C}|MyChatApp.Application\\MyChatApp.Application.csproj|solutionrelative:mychatapp.application\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C731C33-4C0B-43EB-BEF4-7B8AA547A815}|MyChatApp.API\\MyChatApp.API.csproj|c:\\users\\zikol\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\mychatapp-master\\mychatapp.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C731C33-4C0B-43EB-BEF4-7B8AA547A815}|MyChatApp.API\\MyChatApp.API.csproj|solutionrelative:mychatapp.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C731C33-4C0B-43EB-BEF4-7B8AA547A815}|MyChatApp.API\\MyChatApp.API.csproj|c:\\users\\zikol\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\mychatapp-master\\mychatapp.api\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C731C33-4C0B-43EB-BEF4-7B8AA547A815}|MyChatApp.API\\MyChatApp.API.csproj|solutionrelative:mychatapp.api\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C731C33-4C0B-43EB-BEF4-7B8AA547A815}|MyChatApp.API\\MyChatApp.API.csproj|c:\\users\\zikol\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\mychatapp-master\\mychatapp.api\\dto\\updateprofiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C731C33-4C0B-43EB-BEF4-7B8AA547A815}|MyChatApp.API\\MyChatApp.API.csproj|solutionrelative:mychatapp.api\\dto\\updateprofiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C731C33-4C0B-43EB-BEF4-7B8AA547A815}|MyChatApp.API\\MyChatApp.API.csproj|c:\\users\\zikol\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\mychatapp-master\\mychatapp.api\\dto\\registerrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C731C33-4C0B-43EB-BEF4-7B8AA547A815}|MyChatApp.API\\MyChatApp.API.csproj|solutionrelative:mychatapp.api\\dto\\registerrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C731C33-4C0B-43EB-BEF4-7B8AA547A815}|MyChatApp.API\\MyChatApp.API.csproj|c:\\users\\zikol\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\mychatapp-master\\mychatapp.api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C731C33-4C0B-43EB-BEF4-7B8AA547A815}|MyChatApp.API\\MyChatApp.API.csproj|solutionrelative:mychatapp.api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C731C33-4C0B-43EB-BEF4-7B8AA547A815}|MyChatApp.API\\MyChatApp.API.csproj|c:\\users\\zikol\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\mychatapp-master\\mychatapp.api\\controllers\\contactscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C731C33-4C0B-43EB-BEF4-7B8AA547A815}|MyChatApp.API\\MyChatApp.API.csproj|solutionrelative:mychatapp.api\\controllers\\contactscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C731C33-4C0B-43EB-BEF4-7B8AA547A815}|MyChatApp.API\\MyChatApp.API.csproj|c:\\users\\zikol\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\mychatapp-master\\mychatapp.api\\controllers\\chatscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C731C33-4C0B-43EB-BEF4-7B8AA547A815}|MyChatApp.API\\MyChatApp.API.csproj|solutionrelative:mychatapp.api\\controllers\\chatscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C731C33-4C0B-43EB-BEF4-7B8AA547A815}|MyChatApp.API\\MyChatApp.API.csproj|c:\\users\\zikol\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\mychatapp-master\\mychatapp.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C731C33-4C0B-43EB-BEF4-7B8AA547A815}|MyChatApp.API\\MyChatApp.API.csproj|solutionrelative:mychatapp.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C731C33-4C0B-43EB-BEF4-7B8AA547A815}|MyChatApp.API\\MyChatApp.API.csproj|c:\\users\\zikol\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\mychatapp-master\\mychatapp.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2C731C33-4C0B-43EB-BEF4-7B8AA547A815}|MyChatApp.API\\MyChatApp.API.csproj|solutionrelative:mychatapp.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16B12705-8C0C-4EC6-ADA9-439D39630D5C}|MyChatApp.Application\\MyChatApp.Application.csproj|c:\\users\\zikol\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\mychatapp-master\\mychatapp.application\\mychatapp.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{16B12705-8C0C-4EC6-ADA9-439D39630D5C}|MyChatApp.Application\\MyChatApp.Application.csproj|solutionrelative:mychatapp.application\\mychatapp.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65A42278-B489-471F-877D-7D9876937E18}|MyChatApp.Infrastructure\\MyChatApp.Infrastructure.csproj|c:\\users\\zikol\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\mychatapp-master\\mychatapp.infrastructure\\mychatapp.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{65A42278-B489-471F-877D-7D9876937E18}|MyChatApp.Infrastructure\\MyChatApp.Infrastructure.csproj|solutionrelative:mychatapp.infrastructure\\mychatapp.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/MyChatAppDb/True/SqlTable/dbo.Users.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/MyChatAppDb/True/SqlTable/dbo.Chats.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/MyChatAppDb/True/SqlTable/dbo.Contacts.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B7528FD-CC0A-4BC1-A39D-F97A8BC090BD}|MyChatApp.Domain\\MyChatApp.Domain.csproj|c:\\users\\zikol\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\mychatapp-master\\mychatapp.domain\\mychatapp.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8B7528FD-CC0A-4BC1-A39D-F97A8BC090BD}|MyChatApp.Domain\\MyChatApp.Domain.csproj|solutionrelative:mychatapp.domain\\mychatapp.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/MyChatAppDb/True/SqlTable/dbo.ChatMessages.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C731C33-4C0B-43EB-BEF4-7B8AA547A815}|MyChatApp.API\\MyChatApp.API.csproj|c:\\users\\zikol\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\mychatapp-master\\mychatapp.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2C731C33-4C0B-43EB-BEF4-7B8AA547A815}|MyChatApp.API\\MyChatApp.API.csproj|solutionrelative:mychatapp.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C731C33-4C0B-43EB-BEF4-7B8AA547A815}|MyChatApp.API\\MyChatApp.API.csproj|c:\\users\\zikol\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\mychatapp-master\\mychatapp.api\\mychatapp.api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{2C731C33-4C0B-43EB-BEF4-7B8AA547A815}|MyChatApp.API\\MyChatApp.API.csproj|solutionrelative:mychatapp.api\\mychatapp.api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\zikol\\source\\repos\\\u041C\u043E\u0438 \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\ChatSolution\\MyChatApp.Application\\Services\\ChatLogic\\ChatMessageService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\zikol\\source\\repos\\\u041C\u043E\u0438 \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\ChatSolution\\MyChatApp.Application\\Interfaces\\ChatMessageService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IChatRepository.cs",
+              "DocumentMoniker": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Domain\\Repositories\\IChatRepository.cs",
+              "RelativeDocumentMoniker": "MyChatApp.Domain\\Repositories\\IChatRepository.cs",
+              "ToolTip": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Domain\\Repositories\\IChatRepository.cs",
+              "RelativeToolTip": "MyChatApp.Domain\\Repositories\\IChatRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T12:33:41.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "JwtTokenService.cs",
+              "DocumentMoniker": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Application\\Services\\Auth\\JwtTokenService.cs",
+              "RelativeDocumentMoniker": "MyChatApp.Application\\Services\\Auth\\JwtTokenService.cs",
+              "ToolTip": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Application\\Services\\Auth\\JwtTokenService.cs",
+              "RelativeToolTip": "MyChatApp.Application\\Services\\Auth\\JwtTokenService.cs",
+              "ViewState": "AQIAAEYAAAAAAAAAAAAAwDwAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T10:49:45.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Application\\Services\\Auth\\AuthService.cs",
+              "RelativeDocumentMoniker": "MyChatApp.Application\\Services\\Auth\\AuthService.cs",
+              "ToolTip": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Application\\Services\\Auth\\AuthService.cs",
+              "RelativeToolTip": "MyChatApp.Application\\Services\\Auth\\AuthService.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAQwBsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T15:35:48.592Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LoginRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.API\\DTO\\LoginRequestDto.cs",
+              "RelativeDocumentMoniker": "MyChatApp.API\\DTO\\LoginRequestDto.cs",
+              "ToolTip": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.API\\DTO\\LoginRequestDto.cs",
+              "RelativeToolTip": "MyChatApp.API\\DTO\\LoginRequestDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T11:44:02.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FileService.cs",
+              "DocumentMoniker": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.API\\Service\\FileService.cs",
+              "RelativeDocumentMoniker": "MyChatApp.API\\Service\\FileService.cs",
+              "ToolTip": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.API\\Service\\FileService.cs",
+              "RelativeToolTip": "MyChatApp.API\\Service\\FileService.cs",
+              "ViewState": "AQIAAFAAAAAAAAAAAAAqwGEAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T18:10:37.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MyChatApp.API.csproj",
+              "DocumentMoniker": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.API\\MyChatApp.API.csproj",
+              "RelativeDocumentMoniker": "MyChatApp.API\\MyChatApp.API.csproj",
+              "ToolTip": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.API\\MyChatApp.API.csproj",
+              "RelativeToolTip": "MyChatApp.API\\MyChatApp.API.csproj",
+              "ViewState": "AQIAABYAAAAAAAAAAAAAAB8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-06-17T14:49:47.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IChatMessageRepository.cs",
+              "DocumentMoniker": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Domain\\Repositories\\IChatMessageRepository.cs",
+              "RelativeDocumentMoniker": "MyChatApp.Domain\\Repositories\\IChatMessageRepository.cs",
+              "ToolTip": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Domain\\Repositories\\IChatMessageRepository.cs",
+              "RelativeToolTip": "MyChatApp.Domain\\Repositories\\IChatMessageRepository.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAABsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T12:34:21.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IContactRepository.cs",
+              "DocumentMoniker": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Domain\\Repositories\\IContactRepository.cs",
+              "RelativeDocumentMoniker": "MyChatApp.Domain\\Repositories\\IContactRepository.cs",
+              "ToolTip": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Domain\\Repositories\\IContactRepository.cs",
+              "RelativeToolTip": "MyChatApp.Domain\\Repositories\\IContactRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T12:33:23.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "MyChatApp.Infrastructure\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "MyChatApp.Infrastructure\\Data\\AppDbContext.cs",
+              "ViewState": "AQIAAI0AAAAAAAAAAAAUwK8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T15:06:25.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PasswordHash.cs",
+              "DocumentMoniker": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Domain\\ValueObjects\\PasswordHash.cs",
+              "RelativeDocumentMoniker": "MyChatApp.Domain\\ValueObjects\\PasswordHash.cs",
+              "ToolTip": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Domain\\ValueObjects\\PasswordHash.cs",
+              "RelativeToolTip": "MyChatApp.Domain\\ValueObjects\\PasswordHash.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADAAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-30T13:54:39.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Email.cs",
+              "DocumentMoniker": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Domain\\ValueObjects\\Email.cs",
+              "RelativeDocumentMoniker": "MyChatApp.Domain\\ValueObjects\\Email.cs",
+              "ToolTip": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Domain\\ValueObjects\\Email.cs",
+              "RelativeToolTip": "MyChatApp.Domain\\ValueObjects\\Email.cs",
+              "ViewState": "AQIAAAQAAAAAAAAAAAASwCYAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-30T13:53:45.017Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DisplayName.cs",
+              "DocumentMoniker": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Domain\\ValueObjects\\DisplayName.cs",
+              "RelativeDocumentMoniker": "MyChatApp.Domain\\ValueObjects\\DisplayName.cs",
+              "ToolTip": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Domain\\ValueObjects\\DisplayName.cs",
+              "RelativeToolTip": "MyChatApp.Domain\\ValueObjects\\DisplayName.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABcAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-30T13:54:25.484Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DateOfBirth.cs",
+              "DocumentMoniker": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Domain\\ValueObjects\\DateOfBirth.cs",
+              "RelativeDocumentMoniker": "MyChatApp.Domain\\ValueObjects\\DateOfBirth.cs",
+              "ToolTip": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Domain\\ValueObjects\\DateOfBirth.cs",
+              "RelativeToolTip": "MyChatApp.Domain\\ValueObjects\\DateOfBirth.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAACIAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-30T13:54:10.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ValueObject.cs",
+              "DocumentMoniker": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Domain\\ValueObjects\\ValueObject.cs",
+              "RelativeDocumentMoniker": "MyChatApp.Domain\\ValueObjects\\ValueObject.cs",
+              "ToolTip": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Domain\\ValueObjects\\ValueObject.cs",
+              "RelativeToolTip": "MyChatApp.Domain\\ValueObjects\\ValueObject.cs",
+              "ViewState": "AQIAAAQAAAAAAAAAAAAswBsAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-30T13:53:31.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Domain\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "MyChatApp.Domain\\Entities\\User.cs",
+              "ToolTip": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Domain\\Entities\\User.cs",
+              "RelativeToolTip": "MyChatApp.Domain\\Entities\\User.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T15:10:52.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Infrastructure\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "MyChatApp.Infrastructure\\Repositories\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Infrastructure\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "MyChatApp.Infrastructure\\Repositories\\UserRepository.cs",
+              "ViewState": "AQIAAIEAAAAAAAAAAAAiwHEAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-30T14:36:17.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ContactRepository.cs",
+              "DocumentMoniker": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Infrastructure\\Repositories\\ContactRepository.cs",
+              "RelativeDocumentMoniker": "MyChatApp.Infrastructure\\Repositories\\ContactRepository.cs",
+              "ToolTip": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Infrastructure\\Repositories\\ContactRepository.cs",
+              "RelativeToolTip": "MyChatApp.Infrastructure\\Repositories\\ContactRepository.cs",
+              "ViewState": "AQIAABIAAAAAAAAAAAAowCMAAAA1AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T12:36:12.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ChatRepository.cs",
+              "DocumentMoniker": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Infrastructure\\Repositories\\ChatRepository.cs",
+              "RelativeDocumentMoniker": "MyChatApp.Infrastructure\\Repositories\\ChatRepository.cs",
+              "ToolTip": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Infrastructure\\Repositories\\ChatRepository.cs",
+              "RelativeToolTip": "MyChatApp.Infrastructure\\Repositories\\ChatRepository.cs",
+              "ViewState": "AQIAAEMAAAAAAAAAAAA0wEIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T12:37:32.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ChatMessageRepository.cs",
+              "DocumentMoniker": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Infrastructure\\Repositories\\ChatMessageRepository.cs",
+              "RelativeDocumentMoniker": "MyChatApp.Infrastructure\\Repositories\\ChatMessageRepository.cs",
+              "ToolTip": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Infrastructure\\Repositories\\ChatMessageRepository.cs",
+              "RelativeToolTip": "MyChatApp.Infrastructure\\Repositories\\ChatMessageRepository.cs",
+              "ViewState": "AQIAAF4AAAAAAAAAAAAYwEAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T18:25:09.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AppDbContextFactory.cs",
+              "DocumentMoniker": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Infrastructure\\Data\\AppDbContextFactory.cs",
+              "RelativeDocumentMoniker": "MyChatApp.Infrastructure\\Data\\AppDbContextFactory.cs",
+              "ToolTip": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Infrastructure\\Data\\AppDbContextFactory.cs",
+              "RelativeToolTip": "MyChatApp.Infrastructure\\Data\\AppDbContextFactory.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T10:20:37.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Username.cs",
+              "DocumentMoniker": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Domain\\ValueObjects\\Username.cs",
+              "RelativeDocumentMoniker": "MyChatApp.Domain\\ValueObjects\\Username.cs",
+              "ToolTip": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Domain\\ValueObjects\\Username.cs",
+              "RelativeToolTip": "MyChatApp.Domain\\ValueObjects\\Username.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAABcAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-30T13:53:58.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Domain\\Repositories\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "MyChatApp.Domain\\Repositories\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Domain\\Repositories\\IUserRepository.cs",
+              "RelativeToolTip": "MyChatApp.Domain\\Repositories\\IUserRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAABBAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-30T14:19:50.184Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Contact.cs",
+              "DocumentMoniker": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Domain\\Entities\\Contact.cs",
+              "RelativeDocumentMoniker": "MyChatApp.Domain\\Entities\\Contact.cs",
+              "ToolTip": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Domain\\Entities\\Contact.cs",
+              "RelativeToolTip": "MyChatApp.Domain\\Entities\\Contact.cs",
+              "ViewState": "AQIAAEwAAAAAAAAAAAAUwAoAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T17:01:25.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ChatMessage.cs",
+              "DocumentMoniker": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Domain\\Entities\\ChatMessage.cs",
+              "RelativeDocumentMoniker": "MyChatApp.Domain\\Entities\\ChatMessage.cs",
+              "ToolTip": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Domain\\Entities\\ChatMessage.cs",
+              "RelativeToolTip": "MyChatApp.Domain\\Entities\\ChatMessage.cs",
+              "ViewState": "AQIAABsAAAAAAAAAAAAkwC0AAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T17:13:54.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Chat.cs",
+              "DocumentMoniker": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Domain\\Entities\\Chat.cs",
+              "RelativeDocumentMoniker": "MyChatApp.Domain\\Entities\\Chat.cs",
+              "ToolTip": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Domain\\Entities\\Chat.cs",
+              "RelativeToolTip": "MyChatApp.Domain\\Entities\\Chat.cs",
+              "ViewState": "AQIAABcAAAAAAAAAAAAuwDMAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T17:11:57.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Application\\Services\\ChatLogic\\UserService.cs",
+              "RelativeDocumentMoniker": "MyChatApp.Application\\Services\\ChatLogic\\UserService.cs",
+              "ToolTip": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Application\\Services\\ChatLogic\\UserService.cs",
+              "RelativeToolTip": "MyChatApp.Application\\Services\\ChatLogic\\UserService.cs",
+              "ViewState": "AQIAACYAAAAAAAAAAAAswA4AAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T17:05:34.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ContactService.cs",
+              "DocumentMoniker": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Application\\Services\\ChatLogic\\ContactService.cs",
+              "RelativeDocumentMoniker": "MyChatApp.Application\\Services\\ChatLogic\\ContactService.cs",
+              "ToolTip": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Application\\Services\\ChatLogic\\ContactService.cs",
+              "RelativeToolTip": "MyChatApp.Application\\Services\\ChatLogic\\ContactService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAEwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T12:54:35.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ChatService.cs",
+              "DocumentMoniker": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Application\\Services\\ChatLogic\\ChatService.cs",
+              "RelativeDocumentMoniker": "MyChatApp.Application\\Services\\ChatLogic\\ChatService.cs",
+              "ToolTip": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Application\\Services\\ChatLogic\\ChatService.cs",
+              "RelativeToolTip": "MyChatApp.Application\\Services\\ChatLogic\\ChatService.cs",
+              "ViewState": "AQIAAFkAAAAAAAAAAAAuwBwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T12:54:43.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Application\\Interfaces\\IUserService.cs",
+              "RelativeDocumentMoniker": "MyChatApp.Application\\Interfaces\\IUserService.cs",
+              "ToolTip": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Application\\Interfaces\\IUserService.cs",
+              "RelativeToolTip": "MyChatApp.Application\\Interfaces\\IUserService.cs",
+              "ViewState": "AQIAAAQAAAAAAAAAAAAiwBwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T17:05:10.901Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "IFileService.cs",
+              "DocumentMoniker": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Application\\Interfaces\\IFileService.cs",
+              "RelativeDocumentMoniker": "MyChatApp.Application\\Interfaces\\IFileService.cs",
+              "ToolTip": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Application\\Interfaces\\IFileService.cs",
+              "RelativeToolTip": "MyChatApp.Application\\Interfaces\\IFileService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T18:20:35.798Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IContactService.cs",
+              "DocumentMoniker": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Application\\Interfaces\\IContactService.cs",
+              "RelativeDocumentMoniker": "MyChatApp.Application\\Interfaces\\IContactService.cs",
+              "ToolTip": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Application\\Interfaces\\IContactService.cs",
+              "RelativeToolTip": "MyChatApp.Application\\Interfaces\\IContactService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAABKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T12:55:07.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "IChatService.cs",
+              "DocumentMoniker": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Application\\Interfaces\\IChatService.cs",
+              "RelativeDocumentMoniker": "MyChatApp.Application\\Interfaces\\IChatService.cs",
+              "ToolTip": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Application\\Interfaces\\IChatService.cs",
+              "RelativeToolTip": "MyChatApp.Application\\Interfaces\\IChatService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABoAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T12:55:51.554Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Application\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "MyChatApp.Application\\Interfaces\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Application\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "MyChatApp.Application\\Interfaces\\IAuthService.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T15:33:06.817Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.API\\Program.cs",
+              "RelativeDocumentMoniker": "MyChatApp.API\\Program.cs",
+              "ToolTip": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.API\\Program.cs",
+              "RelativeToolTip": "MyChatApp.API\\Program.cs",
+              "ViewState": "AQIAAFoAAAAAAAAAAAAAAGgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T15:46:25.615Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ChatHub.cs",
+              "DocumentMoniker": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.API\\Hubs\\ChatHub.cs",
+              "RelativeDocumentMoniker": "MyChatApp.API\\Hubs\\ChatHub.cs",
+              "ToolTip": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.API\\Hubs\\ChatHub.cs",
+              "RelativeToolTip": "MyChatApp.API\\Hubs\\ChatHub.cs",
+              "ViewState": "AQIAAEkBAAAAAAAAAAAAAEQAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T15:56:33.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "UpdateProfileDto.cs",
+              "DocumentMoniker": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.API\\DTO\\UpdateProfileDto.cs",
+              "RelativeDocumentMoniker": "MyChatApp.API\\DTO\\UpdateProfileDto.cs",
+              "ToolTip": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.API\\DTO\\UpdateProfileDto.cs",
+              "RelativeToolTip": "MyChatApp.API\\DTO\\UpdateProfileDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T09:52:32.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "RegisterRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.API\\DTO\\RegisterRequestDto.cs",
+              "RelativeDocumentMoniker": "MyChatApp.API\\DTO\\RegisterRequestDto.cs",
+              "ToolTip": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.API\\DTO\\RegisterRequestDto.cs",
+              "RelativeToolTip": "MyChatApp.API\\DTO\\RegisterRequestDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAA1AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T11:43:49.656Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.API\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "MyChatApp.API\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.API\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "MyChatApp.API\\Controllers\\UsersController.cs",
+              "ViewState": "AQIAAE8AAAAAAAAAAAAcwG0AAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T13:19:52.061Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ContactsController.cs",
+              "DocumentMoniker": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.API\\Controllers\\ContactsController.cs",
+              "RelativeDocumentMoniker": "MyChatApp.API\\Controllers\\ContactsController.cs",
+              "ToolTip": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.API\\Controllers\\ContactsController.cs",
+              "RelativeToolTip": "MyChatApp.API\\Controllers\\ContactsController.cs",
+              "ViewState": "AQIAAB8AAAAAAAAAAAAmwDYAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T17:17:31.448Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ChatsController.cs",
+              "DocumentMoniker": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.API\\Controllers\\ChatsController.cs",
+              "RelativeDocumentMoniker": "MyChatApp.API\\Controllers\\ChatsController.cs",
+              "ToolTip": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.API\\Controllers\\ChatsController.cs",
+              "RelativeToolTip": "MyChatApp.API\\Controllers\\ChatsController.cs",
+              "ViewState": "AQIAAEAAAAAAAAAAAAAuwDQAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T13:39:01.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "MyChatApp.API\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "MyChatApp.API\\Controllers\\AuthController.cs",
+              "ViewState": "AQIAADAAAAAAAAAAAAAowDMAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T11:41:51.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.API\\appsettings.json",
+              "RelativeDocumentMoniker": "MyChatApp.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.API\\appsettings.json",
+              "RelativeToolTip": "MyChatApp.API\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-05-26T15:57:09.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "MyChatApp.Application.csproj",
+              "DocumentMoniker": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Application\\MyChatApp.Application.csproj",
+              "RelativeDocumentMoniker": "MyChatApp.Application\\MyChatApp.Application.csproj",
+              "ToolTip": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Application\\MyChatApp.Application.csproj",
+              "RelativeToolTip": "MyChatApp.Application\\MyChatApp.Application.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-05-30T12:58:50.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "MyChatApp.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Infrastructure\\MyChatApp.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "MyChatApp.Infrastructure\\MyChatApp.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Infrastructure\\MyChatApp.Infrastructure.csproj",
+              "RelativeToolTip": "MyChatApp.Infrastructure\\MyChatApp.Infrastructure.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-05-26T15:09:08.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "dbo.Users [\u0414\u0430\u043D\u043D\u044B\u0435]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/MyChatAppDb/True/SqlTable/dbo.Users.sql",
+              "ToolTip": "dbo.Users [\u0414\u0430\u043D\u043D\u044B\u0435]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-15T17:51:31.266Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "dbo.Chats [\u0414\u0430\u043D\u043D\u044B\u0435]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/MyChatAppDb/True/SqlTable/dbo.Chats.sql",
+              "ToolTip": "dbo.Chats [\u0414\u0430\u043D\u043D\u044B\u0435]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-07-01T14:34:01.07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "dbo.Contacts [\u0414\u0430\u043D\u043D\u044B\u0435]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/MyChatAppDb/True/SqlTable/dbo.Contacts.sql",
+              "ToolTip": "dbo.Contacts [\u0414\u0430\u043D\u043D\u044B\u0435]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-07-01T14:33:57.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "MyChatApp.Domain.csproj",
+              "DocumentMoniker": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Domain\\MyChatApp.Domain.csproj",
+              "RelativeDocumentMoniker": "MyChatApp.Domain\\MyChatApp.Domain.csproj",
+              "ToolTip": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.Domain\\MyChatApp.Domain.csproj",
+              "RelativeToolTip": "MyChatApp.Domain\\MyChatApp.Domain.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-05-30T13:52:42.952Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "dbo.ChatMessages [\u0414\u0430\u043D\u043D\u044B\u0435]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/MyChatAppDb/True/SqlTable/dbo.ChatMessages.sql",
+              "ToolTip": "dbo.ChatMessages [\u0414\u0430\u043D\u043D\u044B\u0435]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-07-02T18:01:52.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "ChatMessageService.cs",
+              "DocumentMoniker": "C:\\Users\\zikol\\source\\repos\\\u041C\u043E\u0438 \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\ChatSolution\\MyChatApp.Application\\Interfaces\\ChatMessageService.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\source\\repos\\\u041C\u043E\u0438 \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\ChatSolution\\MyChatApp.Application\\Interfaces\\ChatMessageService.cs",
+              "ToolTip": "C:\\Users\\zikol\\source\\repos\\\u041C\u043E\u0438 \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\ChatSolution\\MyChatApp.Application\\Interfaces\\ChatMessageService.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\source\\repos\\\u041C\u043E\u0438 \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\ChatSolution\\MyChatApp.Application\\Interfaces\\ChatMessageService.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T12:55:37.095Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "ChatMessageService.cs",
+              "DocumentMoniker": "C:\\Users\\zikol\\source\\repos\\\u041C\u043E\u0438 \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\ChatSolution\\MyChatApp.Application\\Services\\ChatLogic\\ChatMessageService.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\source\\repos\\\u041C\u043E\u0438 \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\ChatSolution\\MyChatApp.Application\\Services\\ChatLogic\\ChatMessageService.cs",
+              "ToolTip": "C:\\Users\\zikol\\source\\repos\\\u041C\u043E\u0438 \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\ChatSolution\\MyChatApp.Application\\Services\\ChatLogic\\ChatMessageService.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\source\\repos\\\u041C\u043E\u0438 \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\ChatSolution\\MyChatApp.Application\\Services\\ChatLogic\\ChatMessageService.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T12:54:50.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "MyChatApp.API\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "MyChatApp.API\\Properties\\launchSettings.json",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAuwA8AAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-25T11:52:00.285Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "MyChatApp.API",
+              "DocumentMoniker": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.API\\MyChatApp.API.csproj",
+              "RelativeDocumentMoniker": "MyChatApp.API\\MyChatApp.API.csproj",
+              "ToolTip": "C:\\Users\\zikol\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\coursework\\MyChatApp-master\\MyChatApp.API\\MyChatApp.API.csproj",
+              "RelativeToolTip": "MyChatApp.API\\MyChatApp.API.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-06-25T11:51:57.338Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

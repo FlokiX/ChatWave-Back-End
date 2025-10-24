@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "7ETsSLheFYPtA45FAyJzRoDE6nFn+/rIC4gkVVtRaV2JnZ7Q9V1iDNIrUq2kq3ZodFeodqOY5SSmeR+X9sZZ+A==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\zikol\\OneDrive\\Рабочий стол\\coursework\\MyChatApp-master\\MyChatApp.Domain\\MyChatApp.Domain.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\zikol\\.nuget\\packages\\bcrypt.net-next\\4.0.3\\bcrypt.net-next.4.0.3.nupkg.sha512",
+    "C:\\Users\\zikol\\.nuget\\packages\\jose-jwt\\5.2.0\\jose-jwt.5.2.0.nupkg.sha512",
+    "C:\\Users\\zikol\\.nuget\\packages\\portable.bouncycastle\\1.9.0\\portable.bouncycastle.1.9.0.nupkg.sha512"
+  ],
+  "logs": []
+}

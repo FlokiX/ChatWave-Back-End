@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\MyChatApp.API.props" />
+</Project>

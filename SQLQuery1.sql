@@ -1,0 +1,1 @@
+﻿SELECT IsOnline FROM Users WHERE Id = '10c89902-7cd1-4c27-8030-2dcb6e9a87a9';

@@ -1,0 +1,41 @@
+# Visual Studio
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.vs/
+.vs/
+*.vcxitems
+*.vcxitems.filters
+*.vcxproj
+*.vcxproj.filters
+
+# Rider
+.idea/
+*.sln.iml
+
+# VSCode
+.vscode/
+
+# NuGet
+packages/
+*.nupkg
+.nuget/
+
+# ОС
+Thumbs.db
+.DS_Store
+
+# Логи
+*.log
+*.tmp
+
+# Сборки
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
